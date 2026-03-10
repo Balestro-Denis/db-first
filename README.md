@@ -15,3 +15,4 @@
 | doors | INT | numero porte |
 | power_hp | INT | cavalli |
 | description | TEXT | descrizione auto |
+.
